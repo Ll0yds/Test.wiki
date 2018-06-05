@@ -1,3 +1,3 @@
-#*ava
+#Java
 ## JS
 ### PHP
